@@ -1,16 +1,45 @@
-# React + Vite
+# 📱 OTP Login App (Firebase Authentication)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and clean React Vite web application that implements phone number authentication using Firebase OTP verification.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+👉 https://your-vercel-link.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- React (Vite)
+- Firebase Authentication
+- JavaScript (ES6)
+- CSS
 
-## React Compiler
+## ✨ Features
+- Phone number login using OTP
+- Firebase Authentication integration
+- reCAPTCHA verification
+- User session handling (token stored locally)
+- Success screen with user phone number
+- Logout functionality
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🔐 Authentication Flow
+1. User enters phone number  
+2. OTP is sent via Firebase  
+3. User enters OTP  
+4. Verification success → user logged in  
+5. Session stored and displayed  
 
-## Expanding the ESLint configuration
+## ⚠️ Note
+This project uses Firebase test phone numbers for OTP authentication (no real SMS charges).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📦 Installation
+
+```bash
+npm install
+npm run dev
+🌐 Deployment
+
+Deployed using Vercel.
+
+📸 Screenshot
+
+![site ss](image.png)
+
+
