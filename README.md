@@ -3,7 +3,7 @@
 A simple and clean React Vite web application that implements phone number authentication using Firebase OTP verification.
 
 ## 🚀 Live Demo
-👉 https://your-vercel-link.vercel.app
+👉 https://otp-login-app-8rlw.vercel.app/
 
 ## 🛠️ Tech Stack
 - React (Vite)
